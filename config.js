@@ -24,22 +24,22 @@
 //---LINKS DE DEMONSTRAÇÃO ABAIXO: TROQUE PELO SEUS LINKS
 
 // URL of the spreadsheet with menu items (tab: Items)
-const MENU_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTyhSoWbk-NBIHgqaK-7KwKBQSV7FpRKh91xd4nAv1t7Tg_fV0AeVIaQIu2Z3GRC445CVPYfTXnGJPK/pub?gid=1132427241&single=true&output=csv';
+const MENU_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRHlm1kbSVqANzcVbYPYq6lQhk_r-vjedfJCmWbxxcDQ71dK96jO0lO3BDj54e42g/pub?gid=2129101873&single=true&output=csv';
 
 // URL of the spreadsheet with menu categories (tab: Categories)
-const CATEGORIES_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTyhSoWbk-NBIHgqaK-7KwKBQSV7FpRKh91xd4nAv1t7Tg_fV0AeVIaQIu2Z3GRC445CVPYfTXnGJPK/pub?gid=271394769&single=true&output=csv';
+const CATEGORIES_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRHlm1kbSVqANzcVbYPYq6lQhk_r-vjedfJCmWbxxcDQ71dK96jO0lO3BDj54e42g/pub?gid=1565121118&single=true&output=csv';
 
 // URL of the spreadsheet with general settings (tab: Config)
-const CONFIG_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTyhSoWbk-NBIHgqaK-7KwKBQSV7FpRKh91xd4nAv1t7Tg_fV0AeVIaQIu2Z3GRC445CVPYfTXnGJPK/pub?gid=0&single=true&output=csv';
+const CONFIG_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRHlm1kbSVqANzcVbYPYq6lQhk_r-vjedfJCmWbxxcDQ71dK96jO0lO3BDj54e42g/pub?gid=806961999&single=true&output=csv';
 
 // URL of the spreadsheet with operating hours (tab: Hours)
-const HOURS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTyhSoWbk-NBIHgqaK-7KwKBQSV7FpRKh91xd4nAv1t7Tg_fV0AeVIaQIu2Z3GRC445CVPYfTXnGJPK/pub?gid=1842804489&single=true&output=csv';
+const HOURS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRHlm1kbSVqANzcVbYPYq6lQhk_r-vjedfJCmWbxxcDQ71dK96jO0lO3BDj54e42g/pub?gid=943760350&single=true&output=csv';
 
 // URL of the spreadsheet with neighborhoods and delivery fees (tab: Bairros) **OPCIONAL**
-const NEIGHBORHOODS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTyhSoWbk-NBIHgqaK-7KwKBQSV7FpRKh91xd4nAv1t7Tg_fV0AeVIaQIu2Z3GRC445CVPYfTXnGJPK/pub?gid=1634629476&single=true&output=csv';
+const NEIGHBORHOODS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRHlm1kbSVqANzcVbYPYq6lQhk_r-vjedfJCmWbxxcDQ71dK96jO0lO3BDj54e42g/pub?gid=1481763661&single=true&output=csv';
 
 // URL da planilha de cupons de desconto  **OPCIONAL**
-const COUPONS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTyhSoWbk-NBIHgqaK-7KwKBQSV7FpRKh91xd4nAv1t7Tg_fV0AeVIaQIu2Z3GRC445CVPYfTXnGJPK/pub?gid=1144201431&single=true&output=csv';
+const COUPONS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRHlm1kbSVqANzcVbYPYq6lQhk_r-vjedfJCmWbxxcDQ71dK96jO0lO3BDj54e42g/pub?gid=1897180853&single=true&output=csv';
 
 
 // ====================================================================
